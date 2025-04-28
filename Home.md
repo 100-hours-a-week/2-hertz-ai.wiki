@@ -1,4 +1,4 @@
-# Hertz Backend Wiki
+# Hertz AI Wiki
 
 
 <br />
