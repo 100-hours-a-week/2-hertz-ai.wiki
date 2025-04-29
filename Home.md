@@ -80,7 +80,7 @@ DB 컬럼명 | 팀 합의에 따라 snake_case 사용 | DB 설계 시 팀/DB 종
 
 | 규칙 | 설명 |
 |:---|:---|
-| **영어 소문자 제목* | sentence-case (ex: Fix a bug in signal matching) |
+| **영어 대소문자 스타일** | sentence-case (ex: Fix a bug in signal matching) |
 | **마침표 금지** | 제목 끝에 마침표(`.`)를 붙이지 않습니다. |
 | **최소 길이** | 제목은 **5자 이상**이어야 합니다. |
 | **최대 길이** | 전체 커밋 메시지(헤더)는 **72자를 초과하지 않아야** 합니다. |
