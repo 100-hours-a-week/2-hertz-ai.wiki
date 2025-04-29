@@ -63,8 +63,8 @@ Python 코드 내 변수명/함수명 | snake_case (소문자+언더바) | Pytho
 Python 클래스명 | PascalCase (대문자 시작) | 클래스는 명확한 객체 표현이므로 PascalCase 사용
 상수명 | UPPER_SNAKE_CASE (대문자+언더바) | 변경되지 않는 상수값은 명확히 구분
 모듈/파일명 | snake_case | 파일 이름은 가볍고 명확하게 유지
-API 요청/응답 필드명 (JSON) | camelCase | API 설계 일관성 위함
-DB 컬럼명 | 팀 합의에 따라 camelCase 사용 | DB 설계 시 팀/DB 종류 고려하여 camelCase 사용 
+API 요청/응답 필드명 (JSON) | camelCase | 프론트엔드(JavaScript) 친화적인 표준 & API 설계 일관성 위함
+DB 컬럼명 | 팀 합의에 따라 snake_case 사용 | DB 설계 시 팀/DB 종류 고려하여 snake_case 사용 
 
 ### 3. 커밋 메시지 컨벤션
 
